@@ -1,0 +1,15 @@
+{
+  "name": "wms-cypress-automation",
+  "version": "1.0.0",
+  "description": "Cypress E2E Automation Framework for Warehouse Management System",
+  "scripts": {
+    "cy:open": "env -u ELECTRON_RUN_AS_NODE cypress open",
+    "cy:run": "env -u ELECTRON_RUN_AS_NODE cypress run",
+    "cy:chrome": "env -u ELECTRON_RUN_AS_NODE cypress run --browser chrome",
+    "test": "env -u ELECTRON_RUN_AS_NODE cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}

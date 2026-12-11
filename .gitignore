@@ -1,0 +1,10 @@
+node_modules/
+frontend/dist/
+selenium-automation/target/
+.env
+backend/.env
+cypress-automation/cypress/downloads/
+cypress-automation/cypress/videos/
+*.pid
+*-ci.log
+.DS_Store
